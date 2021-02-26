@@ -1,19 +1,22 @@
 # Data and Methods
 ## Precipitation
-### Ground-based Stations
-
+### Ground-based Stations  
+- Department of Water and Sanitation [Hydrological Services Division](https://duq.box.com/s/ph6zi2r3zfp88wlh8oyphnxhyun84ux6)  
+- [NOAA National Centers for Environmental Information](https://www.ncdc.noaa.gov/), look at Climate Data Online (CDO)
 ### TRMM and GPM
 
 ### GLDAS Reanalysis and Models
 
 ## Land Cover Data
 ### DEM  
-For slope
+For slope  
+- [Earth Explorer](https://earthexplorer.usgs.gov/)
 ### Land cover
-[SANLC](https://www.environment.gov.za/projectsprogrammes/egis_landcover_datasets)  
-Data from Max
-### SCS Curve Number
-[TR-55](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb1044171.pdf)  
+- [SANLC](https://www.environment.gov.za/projectsprogrammes/egis_landcover_datasets)  
+- Data from Max with Google Earth Engine
+### SCS Curve Number  
+Based on the land cover, we need to determine the curve number appropriate to the area.  
+- [TR-55](https://www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb1044171.pdf)  
 
 ## Hydrologic Model
 [HEC-HMS](https://www.hec.usace.army.mil/software/hec-hms/)
