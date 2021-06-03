@@ -20,3 +20,6 @@
 - YouTube Tutorial: RUS Demo Land Subsidence using Sentinel-1 (https://www.youtube.com/watch?v=9__baWNmoJQ)
 - YouTube: Sentinel-1 displacements map in SNAP (https://www.youtube.com/watch?v=kaZLp8JGlXc)
 - TOPS Interferometry Tutorial Step by Step Guide (http://step.esa.int/docs/tutorials/S1TBX%20TOPSAR%20Interferometry%20with%20Sentinel-1%20Tutorial_v2.pdf)
+
+### GPS Verification of Subsidence 
+- Mozambique GPS Network:http://corsmap.com
