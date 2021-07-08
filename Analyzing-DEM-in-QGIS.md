@@ -1,5 +1,5 @@
 # Data Downloads
-Download in GeoTIFF format, which contains pixel values and geographic location.  
+Download DEMs here: https://earthexplorer.usgs.gov/ Download in GeoTIFF format, which contains pixel values and geographic location.  
 Make sure you have QGIS version 3.16.1 with GRASS 7.8.4. Download here: https://qgis.org/en/site/forusers/download.html
 The OSGeo4W Network Installer installs the latest long-term release and additional packages (like GRASS). 
 
@@ -15,8 +15,9 @@ The OSGeo4W Network Installer installs the latest long-term release and addition
 
 # Identify Watersheds
 ## Method
-1. Use the merged, clipped, and reprojected DEM from step 4 above.
-2. 
+1. Using the search bar in the bottom left corner, find the GRASS tool r.fill.dir. Choose the merged, clipped, and reprojected DEM from step 4 above as your elevation layer. Leave the output direction format as grass. Save the depressionless DEM as new file (called accumulation) and save the flow direction as new file. Run.
+2. Open raster calculator: Raster > Raster Calculator. You want the flow direction values to all be positive. You can double click on your file name (in this step, your flow direction file) in the raster bands box to have it appear in the raster calculator expression. Type into the raster calculator expression box: "flowdirection@1 < 0" *-1* flowdirection@1 + "flowdirection@1 >= 0" * flowdirection@1". You can double click on your file name in the raster bands box to have it appear in the raster calculator expression. Name output layer "flowdirectionabs" as this layer is now the absolute value of the flow direction. Use the three dots on the right side to choose where to save it. Leave the file in geoTIFF format. Select OK.
+3. Right click on flowdirectionabs in the layers tab and select properties. Go to symbology. Under band rendering, select paletted/unique color values. The band will be "band 1(Gray)". Click the dropdown arrow next to color ramp and select spectral. Click the color ramp anywhere and select edit color ramp.
 
 ## Compare to Published Watersheds
 [kmz](https://duq.box.com/shared/static/ph6zi2r3zfp88wlh8oyphnxhyun84ux6.kmz) file.  
