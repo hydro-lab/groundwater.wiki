@@ -2,7 +2,7 @@
 Download HEC-HMS here: https://www.hec.usace.army.mil/software/hec-hms/downloads.aspx
 Download QGIS here: https://qgis.org/en/site/forusers/download.html
 ## Data Sets
-1. Terrain and Map Data in QGIS - this could include: country borders, river basin areas, rivers and streams, elevation models, etc. Terrain data types: .shp 
+1. Terrain and Map Data in QGIS - this could include: country borders, river basin areas, rivers and streams, elevation models, etc. Terrain data types: .shp, .tif.
 
 ### Method
 1. Start HEC-HMS and create a new project. Name the project according to the desired watershed model. Choose a location to save the project. Set the Default Unit System to U.S. Customary or Metric.
