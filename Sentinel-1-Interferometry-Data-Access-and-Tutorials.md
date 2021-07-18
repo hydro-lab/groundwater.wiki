@@ -9,8 +9,8 @@
 - [Intro to Mapping Displacement and Subsidence Using InSAR](https://www.youtube.com/watch?v=x9njQKgm388)
 
 ### Data Access  
-- ASF Vertex (https://search.asf.alaska.edu/#/)
-- Getting Started with SAR (https://asf.alaska.edu/how-to/get-started/#daac_data)
+- [ASF Vertex](https://search.asf.alaska.edu/#/)
+- [Getting Started with SAR](https://asf.alaska.edu/how-to/get-started/#daac_data)
 
 ### Tutorials for Creating Interferograms and Displacement Maps
 - [Creating an Interferogram Using Sentinel-1 Toolbox](https://asf.alaska.edu/how-to/data-recipes/create-an-interferogram-using-esas-sentinel-1-toolbox/)
