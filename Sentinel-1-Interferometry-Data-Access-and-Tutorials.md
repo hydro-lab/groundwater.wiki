@@ -18,7 +18,7 @@
 - Creating a Deformation Map from an Unwrapped Interferogram: https://asf.alaska.edu/how-to/data-recipes/interpreting-an-unwrapped-interferogram-creating-a-deformation-map/
 - How to Download Sentinel-1 InSAR Time-series Data (https://www.youtube.com/watch?v=M8GRcQL5N1M)
 - RUS Webinar Land Subsidence mapping with Sentinel-1 (https://www.youtube.com/watch?v=w6ilV74r2RQ)
-- YouTube Tutorial: RUS Demo Land Subsidence using Sentinel-1 (https://www.youtube.com/watch?v=9__baWNmoJQ)
+- RUS Demo Land Subsidence using Sentinel-1 (https://www.youtube.com/watch?v=9__baWNmoJQ)
 - YouTube: Sentinel-1 displacements map in SNAP (https://www.youtube.com/watch?v=kaZLp8JGlXc)
 - TOPS Interferometry Tutorial Step by Step Guide (http://step.esa.int/docs/tutorials/S1TBX%20TOPSAR%20Interferometry%20with%20Sentinel-1%20Tutorial_v2.pdf)
 
