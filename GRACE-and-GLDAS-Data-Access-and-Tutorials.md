@@ -5,6 +5,7 @@
 ## Data Access for GLDAS
 - [Giovanni](https://giovanni.gsfc.nasa.gov/giovanni/)
 - Assimilates GRACE data to quantify ground water storage (mm)
+- Search for "GLDAS_CLSM025_DA1_D_v2.2" 
 
 ## Tutorials
 - [NASA ARSET: Groundwater Monitoring using Observations from NASA's GRACE Missions](https://www.youtube.com/watch?v=3x76e2rsjIY)
