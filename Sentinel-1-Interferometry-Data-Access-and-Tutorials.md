@@ -16,7 +16,7 @@
 - Creating an Interferogram Using Sentinel-1 Toolbox (https://asf.alaska.edu/how-to/data-recipes/create-an-interferogram-using-esas-sentinel-1-toolbox/)
 - How to Phase Unwrap an Interferogram: https://asf.alaska.edu/how-to/data-recipes/phase-unwrap-an-interferogram/
 - Creating a Deformation Map from an Unwrapped Interferogram: https://asf.alaska.edu/how-to/data-recipes/interpreting-an-unwrapped-interferogram-creating-a-deformation-map/
-- YouTube: How to Download Sentinel-1 | InSAR Time-series Data | Monitoring Deformations Settlement Subsidence (https://www.youtube.com/watch?v=M8GRcQL5N1M)
+- How to Download Sentinel-1 InSAR Time-series Data (https://www.youtube.com/watch?v=M8GRcQL5N1M)
 - YouTube Tutorial: RUS Webinar Land Subsidence mapping with Sentinel-1 - HAZA03 (https://www.youtube.com/watch?v=w6ilV74r2RQ)
 - YouTube Tutorial: RUS Demo Land Subsidence using Sentinel-1 (https://www.youtube.com/watch?v=9__baWNmoJQ)
 - YouTube: Sentinel-1 displacements map in SNAP (https://www.youtube.com/watch?v=kaZLp8JGlXc)
