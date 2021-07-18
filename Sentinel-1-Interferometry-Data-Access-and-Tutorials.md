@@ -22,5 +22,24 @@
 - YouTube: Sentinel-1 displacements map in SNAP (https://www.youtube.com/watch?v=kaZLp8JGlXc)
 - TOPS Interferometry Tutorial Step by Step Guide (http://step.esa.int/docs/tutorials/S1TBX%20TOPSAR%20Interferometry%20with%20Sentinel-1%20Tutorial_v2.pdf)
 
+### Methods 
+#### Creating Interferograms and Deformation Maps in SNAP 
+- Upload master (earlier date) and slave (later date) images downloaded from ASF Vertex into SNAP
+- S-1 TOPS Coregistration (if planning to merge, complete step for IW1, IW2 and IW3 subswaths) 
+- Interferogram Formation (if planning to merge, complete step for IW1, IW2 and IW3 subswaths) 
+- S-1 TOPS Deburst (if planning to merge, complete step for IW1, IW2 and IW3 subswaths) 
+- *S-1 TOPS Merge if necessary 
+- Topographic Phase Removal
+- Multilooking
+- Goldstein Phase Filter
+- Snaphu Export
+- Unwrap in Snaphu
+- Snaphu Import
+- Phase to Displacement 
+- Range-Doppler Terrain Correction (complete for both unwrapped interferogram and displacement map) 
+- Create Stack (include unwrapped interferogram and displacement map) 
+- Mask out areas of low coherence 
+- Adjust color scheme of masked displacement as needed
+
 ### GPS Verification of Subsidence 
 - Mozambique GPS Network:http://corsmap.com
