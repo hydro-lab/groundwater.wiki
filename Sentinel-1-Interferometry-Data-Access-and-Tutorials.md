@@ -7,8 +7,10 @@
 - European Space Agency Sentinel-1 User Guide Overview of Interferometry (https://sentinel.esa.int/web/sentinel/user-guides/sentinel-1-sar/product-overview/interferometry)
 - European Space Agency InSAR Principles Guidelines for SAR Interferometry Processing and Interpretation (http://www.esa.int/About_Us/ESA_Publications/InSAR_Principles_Guidelines_for_SAR_Interferometry_Processing_and_Interpretation_br_ESA_TM-19)
 
-### Resources For Creating Interferograms from SAR 
+### Data Access  
 - Data search: https://search.asf.alaska.edu/#/
+
+### Tutorials for Creating Interferograms and Displacement Maps
 - Creating an Interferogram Using Sentinel-1 Toolbox: https://asf.alaska.edu/how-to/data-recipes/create-an-interferogram-using-esas-sentinel-1-toolbox/
 - Get Started with SAR: https://asf.alaska.edu/how-to/get-started/#daac_data
 - YouTube: Mapping Displacement and Subsidence ADWR Land Subsidence Monitoring Program Using INSAR Data (https://www.youtube.com/watch?v=x9njQKgm388)
