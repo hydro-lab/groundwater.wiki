@@ -8,13 +8,13 @@
 - European Space Agency InSAR Principles Guidelines for SAR Interferometry Processing and Interpretation (http://www.esa.int/About_Us/ESA_Publications/InSAR_Principles_Guidelines_for_SAR_Interferometry_Processing_and_Interpretation_br_ESA_TM-19)
 
 ### Data Access  
-- Data search: https://search.asf.alaska.edu/#/
+- https://search.asf.alaska.edu/#/
+- Getting Started with SAR: https://asf.alaska.edu/how-to/get-started/#daac_data
 
 ### Tutorials for Creating Interferograms and Displacement Maps
 - Creating an Interferogram Using Sentinel-1 Toolbox: https://asf.alaska.edu/how-to/data-recipes/create-an-interferogram-using-esas-sentinel-1-toolbox/
 - How to Phase Unwrap an Interferogram: https://asf.alaska.edu/how-to/data-recipes/phase-unwrap-an-interferogram/
 - Creating a Deformation Map from an Unwrapped Interferogram: https://asf.alaska.edu/how-to/data-recipes/interpreting-an-unwrapped-interferogram-creating-a-deformation-map/
-- Get Started with SAR: https://asf.alaska.edu/how-to/get-started/#daac_data
 - YouTube: Mapping Displacement and Subsidence ADWR Land Subsidence Monitoring Program Using INSAR Data (https://www.youtube.com/watch?v=x9njQKgm388)
 - YouTube: How to Download Sentinel-1 | InSAR Time-series Data | Monitoring Deformations Settlement Subsidence (https://www.youtube.com/watch?v=M8GRcQL5N1M)
 - YouTube Tutorial: RUS Webinar Land Subsidence mapping with Sentinel-1 - HAZA03 (https://www.youtube.com/watch?v=w6ilV74r2RQ)
