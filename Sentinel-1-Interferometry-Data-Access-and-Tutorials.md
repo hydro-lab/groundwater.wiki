@@ -1,6 +1,3 @@
-### Interferometer Examples
-- [https://youtu.be/VyePASErr5Q](https://youtu.be/VyePASErr5Q) - amazing for its 90s-ness!
-- [https://youtu.be/Ip_jdcA8fcw](https://youtu.be/Ip_jdcA8fcw) - CalTech
 
 ### Introduction to SAR and Interferometry 
 - USGS Overview of InSAR (https://www.usgs.gov/centers/ca-water-ls/science/interferometric-synthetic-aperture-radar-insar?qt-science_center_objects=0#qt-science_center_objects)
