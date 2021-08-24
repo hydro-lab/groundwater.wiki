@@ -11,7 +11,6 @@
 ### Data Access  
 - [ASF Vertex](https://search.asf.alaska.edu/#/)
 - [Getting Started with SAR](https://asf.alaska.edu/how-to/get-started/#daac_data)
-- [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
 ### Tutorials for Creating Interferograms and Displacement Maps
 - [Creating an Interferogram Using Sentinel-1 Toolbox](https://asf.alaska.edu/how-to/data-recipes/create-an-interferogram-using-esas-sentinel-1-toolbox/)
@@ -24,12 +23,13 @@
 - [TOPS Interferometry Tutorial Step by Step Guide](http://step.esa.int/docs/tutorials/S1TBX%20TOPSAR%20Interferometry%20with%20Sentinel-1%20Tutorial_v2.pdf)
 
 ### Methods 
-#### Creating Interferograms and Deformation Maps in SNAP 
-- Upload master (earlier date) and slave (later date) images downloaded from ASF Vertex into SNAP
-- S-1 TOPS Coregistration (if planning to merge, complete step for IW1, IW2 and IW3 subswaths) 
-- Interferogram Formation (if planning to merge, complete step for IW1, IW2 and IW3 subswaths) 
-- S-1 TOPS Deburst (if planning to merge, complete step for IW1, IW2 and IW3 subswaths) 
-- *S-1 TOPS Merge if necessary 
+#### Downloading Images
+- [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
+
+#### Creating Interferograms in SNAP 
+- S-1 TOPS Coregistration
+- Interferogram Formation 
+- S-1 TOPS Deburst 
 - Topographic Phase Removal
 - Multilooking
 - Goldstein Phase Filter
