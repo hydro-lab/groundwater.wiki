@@ -11,6 +11,7 @@
 ### Data Access  
 - [ASF Vertex](https://search.asf.alaska.edu/#/)
 - [Getting Started with SAR](https://asf.alaska.edu/how-to/get-started/#daac_data)
+- [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
 ### Tutorials for Creating Interferograms and Displacement Maps
 - [Creating an Interferogram Using Sentinel-1 Toolbox](https://asf.alaska.edu/how-to/data-recipes/create-an-interferogram-using-esas-sentinel-1-toolbox/)
