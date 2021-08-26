@@ -26,7 +26,7 @@
 #### Downloading Images
 - [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
-#### Creating Interferograms in SNAP 
+#### Generating Interferograms in SNAP 
 - S-1 TOPS Coregistration
 - Interferogram Formation 
 - S-1 TOPS Deburst 
@@ -41,3 +41,14 @@
 - Create Stack (include unwrapped interferogram and displacement map) 
 - Mask out areas of low coherence 
 - Adjust color scheme of masked displacement as needed
+
+#### Generating Interferograms through Alaska Satellite Facility (ASF) HyP3 Tool
+- Create or login to ASF Vertex account [ASF Vertex](https://search.asf.alaska.edu/#/)
+- To compare multiple slave images to one master image (i.e. comparing 01/01/2016 to 01/08/2016, 01/16/2016 and 01/24/16) use the Baseline tool
+- To generate a time-series of interferograms (as needed for monitoring subsidence) use the SBAS tool
+- Add selected pairs to the On-Demand queue and select InSAR GAMMA 
+- Go to the On-Demand queue and submit jobs
+- Review the status of products under the Submitted Jobs tab (products are available for 14 days) 
+- Products are zip files that contain wrapped and unwrapped interferograms, as well as vertical displacement maps and other bands 
+- For more information on how interferograms are processed in HyP3, visit the [InSAR product guide](https://hyp3-docs.asf.alaska.edu/guides/insar_product_guide/) or either of the InSAR GAMMA explanations [1](https://hyp3.asf.alaska.edu/about) or [2](https://hyp3-examples.s3-us-west-2.amazonaws.com/InSAR_GAMMA/sample_metadata/S1AA_20190704T135158_20190716T135159_VVP012_INT80_G_ueF_8745.README.pdf)
+- For m
