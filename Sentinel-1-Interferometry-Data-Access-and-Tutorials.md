@@ -52,3 +52,4 @@
 - Products are zip files that contain wrapped and unwrapped interferograms, as well as vertical displacement maps and other bands 
 - For more information on how interferograms are processed in HyP3, visit the [InSAR product guide](https://hyp3-docs.asf.alaska.edu/guides/insar_product_guide/) or either of the InSAR GAMMA explanations [1](https://hyp3.asf.alaska.edu/about) or [2](https://hyp3-examples.s3-us-west-2.amazonaws.com/InSAR_GAMMA/sample_metadata/S1AA_20190704T135158_20190716T135159_VVP012_INT80_G_ueF_8745.README.pdf)
 - For more information on how to use HyP3's InSAR On Demand tool, click [here](https://storymaps.arcgis.com/stories/68a8a3253900411185ae9eb6bb5283d3) 
+- Click [here](https://gitter.im/ASFHyP3/community#) to ask a question or get help from the ASF team 
