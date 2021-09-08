@@ -27,7 +27,7 @@
 - [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
 #### Generating Interferograms in SNAP 
-- Open products downloaded from ASF Vertex
+- Open products downloaded from ASF Vertex using "Open Product" button
 - Create a graph with the following steps and name it "Pre_processing"
 > Read --> TOPSAR Split --> Apply Orbit Files --> Write 
 > Run this graph on all products using Batch Processing Tool
@@ -36,10 +36,13 @@
 > Read / Read(2) --> Back geocoding --> Enhanced Spectral Diversity --> Interferogram --> TOPSAR Deburst --> Write
 > _Read should contain your master image (earlier) and Read(2) should contain your slave image (later) but both should be connected to backgeocoding_
 
-- Topographic Phase Removal
-- Multilooking
-- Goldstein Phase Filter
-- Snaphu Export
+- Create a graph with the following steps and name it "Interferogram_Processing"
+> Read --> Topographic Phase Removal --> Multilooking --> Goldstein Phase Filter --> Write
+> Run this graph on all products using Batch Processing Tool 
+
+- Create a graph with the following steps and name it "SNAPHU_Export"
+> Read -->  
+
 - Unwrap in Snaphu
 - Snaphu Import
 - Phase to Displacement 
