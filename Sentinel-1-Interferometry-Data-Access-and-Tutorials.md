@@ -29,7 +29,7 @@
 #### Generating Interferograms in SNAP 
 - Open products downloaded from ASF Vertex
 - Create a graph with the following steps 
-* TOPS split and apply orbit file
+* > TOPS split and apply orbit file
 
 - S-1 TOPS Coregistration
 - Interferogram Formation 
