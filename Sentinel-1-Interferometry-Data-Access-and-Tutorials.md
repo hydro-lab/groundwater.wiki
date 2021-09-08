@@ -27,8 +27,10 @@
 - [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
 #### Generating Interferograms in SNAP 
-- TOPS split and apply orbit file
-- Subset to smaller area if needed 
+- Open products downloaded from ASF Vertex
+- Create a graph with the following steps 
+* TOPS split and apply orbit file
+
 - S-1 TOPS Coregistration
 - Interferogram Formation 
 - S-1 TOPS Deburst 
