@@ -28,10 +28,12 @@
 
 #### Generating Interferograms in SNAP 
 - Open products downloaded from ASF Vertex
-- Create a graph with the following steps 
-* > TOPS split and apply orbit file
-
-- S-1 TOPS Coregistration
+- Create a graph with the following steps and name it "Pre_processing"
+> Read --> TOPSAR Split --> Apply Orbit Files --> Write 
+> Run this graph on all products using Batch Processing Tool
+- Create a graph with the following steps and name it "Interferogram_Formation"
+> Read and Read(2) --> Back geocoding --> Enhanced Spectral Diversity --> Interferogram --> TOPSAR Deburst --> Write
+> Read should contain your master image (earlier) and Read(2) should contain your slave image (later) but both should be connected to backgeocoding
 - Interferogram Formation 
 - S-1 TOPS Deburst 
 - Topographic Phase Removal
