@@ -1,4 +1,4 @@
-# Potential Data Sources
+# Remote Sensing Potential Data Access
 ## [Dynamic Surface Water Extent](https://www.usgs.gov/core-science-systems/nli/landsat/landsat-dynamic-surface-water-extent?qt-science_support_page_related_con=0#qt-science_support_page_related_con)
 - Only available for the U.S.
 - Could same algorithm be applied to other rivers? 
@@ -16,3 +16,17 @@ Reach Level A-priori Discharge Estimates for SWOT (GRADES)
 - 3-hourly river discharge record globally for 2.94 million river reaches during the 40-year period of 1980-2019
 - Underlying modeling chain consists of the VIC land surface model (0.05°, 3-hourly) that is well calibrated and bias corrected and the RAPID routing model (2.94 million river/catchment vectors), with precipitation input from MSWEP and other meteorological fields downscaled from ERA5
 - American Meteorological Society: [Global Reach-level 3-hourly River Flood Reanalysis (1980-2019)](https://journals.ametsoc.org/view/journals/bams/aop/BAMS-D-20-0057.1/BAMS-D-20-0057.1.xml)
+
+# Ground Monitoring 
+## [Mozambique Regional Administration of Waters in the South (ARA-Sul)](https://www.ara-sul.gov.mz/)
+
+## [Ministry of Public Works and Housing - National Water Directorate](http://www.dnaguas.gov.mz/?__target__=home)
+- Navigate to display --> DNGRH display 
+- Interactive GIS map showing locations and names of hydrometric stations in Mozambique 
+- E-38 Station along irrigation canal north of XaiXai
+- E-35 Station along Limpopo south of Chokwe (Chirrunduo) Dam
+
+## [National Directorate of Water Resources Management - DNGRH](http://www.dngrh.gov.mz/index.php)
+- Navigate to structure --> watershed management 
+- Scroll down for explanation of National Information System for Integrated Water Resources Management (NIWRMIS)
+- Navigate to structure --> watershed management --> hydrographic bulletin to review reports 
