@@ -64,4 +64,4 @@
 - Click [here](https://gitter.im/ASFHyP3/community#) to ask a question or get help from the ASF team 
 
 ### Persistent Scatterer Interferometry (StaMPS) 
-- [SNAP2StaMPS: Data preparation for StaMPS PSI processing with SNAP] (https://rus-copernicus.eu/portal/wp-content/uploads/library/education/training/HAZA09_SNAP2StaMPS_MexicoCity_Tutorial.pdf)
+- [SNAP2StaMPS: Data preparation for StaMPS PSI processing with SNAP](https://rus-copernicus.eu/portal/wp-content/uploads/library/education/training/HAZA09_SNAP2StaMPS_MexicoCity_Tutorial.pdf)
