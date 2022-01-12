@@ -63,4 +63,5 @@
 - For more information on how to use HyP3's InSAR On Demand tool, click [here](https://storymaps.arcgis.com/stories/68a8a3253900411185ae9eb6bb5283d3) 
 - Click [here](https://gitter.im/ASFHyP3/community#) to ask a question or get help from the ASF team 
 
-### Generating Time Series Interferograms through MintPY
+### Persistent Scatterer Interferometry (StaMPS) 
+- [SNAP2StaMPS: Data preparation for StaMPS PSI processing with SNAP] (https://rus-copernicus.eu/portal/wp-content/uploads/library/education/training/HAZA09_SNAP2StaMPS_MexicoCity_Tutorial.pdf)
