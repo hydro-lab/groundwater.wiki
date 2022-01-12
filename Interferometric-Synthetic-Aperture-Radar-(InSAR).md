@@ -45,7 +45,7 @@
 - Mask out areas of low coherence 
 - Adjust color scheme of masked displacement as needed
 
-#### Generating Interferograms through Alaska Satellite Facility (ASF) HyP3 Tool
+### Generating Interferograms using Alaska Satellite Facility (ASF) HyP3 Tool
 - Create or login to ASF Vertex account [ASF Vertex](https://search.asf.alaska.edu/#/)
 - To compare multiple slave images to one master image (i.e. comparing 01/01/2016 to 01/08/2016, 01/16/2016 and 01/24/16) use the Baseline tool
 - To generate a time-series of interferograms (as needed for monitoring subsidence) use the SBAS tool
@@ -59,3 +59,4 @@
 
 ### Persistent Scatterer Interferometry (StaMPS) 
 - [SNAP2StaMPS: Data preparation for StaMPS PSI processing with SNAP](https://rus-copernicus.eu/portal/wp-content/uploads/library/education/training/HAZA09_SNAP2StaMPS_MexicoCity_Tutorial.pdf)
+- [StaMPS/MTI Manual](https://homepages.see.leeds.ac.uk/~earahoo/stamps/StaMPS_Manual_v4.1b1.pdf) 
