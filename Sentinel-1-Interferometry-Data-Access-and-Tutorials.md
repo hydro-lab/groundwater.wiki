@@ -22,8 +22,7 @@
 - [YouTube: Sentinel-1 displacements map in SNAP](https://www.youtube.com/watch?v=kaZLp8JGlXc)
 - [TOPS Interferometry Tutorial Step by Step Guide](http://step.esa.int/docs/tutorials/S1TBX%20TOPSAR%20Interferometry%20with%20Sentinel-1%20Tutorial_v2.pdf)
 
-### Methods 
-#### Downloading Images
+### Downloading Images using Alaska Satellite Facility (ASF) Vertex tool
 - [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
 #### Generating Interferograms in SNAP 
