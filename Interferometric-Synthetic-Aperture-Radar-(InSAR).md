@@ -1,5 +1,5 @@
 
-### Introduction to SAR and Interferometry 
+### Introduction to Interferometric Synthetic Aperture Radar (InSAR)
 - [USGS Overview of InSAR](https://www.usgs.gov/centers/ca-water-ls/science/interferometric-synthetic-aperture-radar-insar?qt-science_center_objects=0#qt-science_center_objects)
 - [USGS InSAR Fact Sheet](https://pubs.usgs.gov/fs/fs-051-00/pdf/fs-051-00.pdf)
 - [NASA Overview of SAR](https://nisar.jpl.nasa.gov/mission/get-to-know-sar/overview/) 
@@ -26,6 +26,7 @@
 - [Mass Downloading Images Using Python Script](https://www.youtube.com/watch?v=gIkgDbOlqOU)
 
 ### Generating Interferograms using Sentinel-1 SNAP software 
+- ***Not the best technique for time-series analysis (intense and long processing)
 - Open products downloaded from ASF Vertex using "Open Product" button in SNAP
 - TOPSAR Split 
 - Apply Orbit Files 
@@ -58,5 +59,13 @@
 - Click [here](https://gitter.im/ASFHyP3/community#) to ask a question or get help from the ASF team 
 
 ### Persistent Scatterer Interferometry (StaMPS) 
+- One technique for time series analysis 
 - [SNAP2StaMPS: Data preparation for StaMPS PSI processing with SNAP](https://rus-copernicus.eu/portal/wp-content/uploads/library/education/training/HAZA09_SNAP2StaMPS_MexicoCity_Tutorial.pdf)
 - [StaMPS/MTI Manual](https://homepages.see.leeds.ac.uk/~earahoo/stamps/StaMPS_Manual_v4.1b1.pdf) 
+
+### Miami InSAR time-series software in Python (MintPy)
+- Another technique for time series analysis 
+
+- If you pre-process interferograms using HyP3 and then follow the HyP3 -> MintPy workflow, you will not be able to look at results in GIS softwares or Google Earth. This is because HyP3 generates interferograms in UTM coordinate systems, which the save_qgis.py and save_kmz.py scripts from MintPy are unable to read. Therefore, you must reproject the HyP3 images before processing them through MintPy using QGIS if you only have a few images or gdalwarp if you have many. 
+- [GDALwarp Documentation](https://gdal.org/programs/gdalwarp.html)
+- [Reprojecting with GDALwarp Tutorial](https://www.youtube.com/watch?v=j9iB27RWOTg)
