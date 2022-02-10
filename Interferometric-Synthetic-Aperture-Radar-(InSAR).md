@@ -69,3 +69,4 @@
 - If you pre-process interferograms using HyP3 and then follow the HyP3 -> MintPy workflow, you will not be able to look at results in GIS softwares or Google Earth. This is because HyP3 generates interferograms in UTM coordinate systems, which the save_qgis.py and save_kmz.py scripts from MintPy are unable to read. Therefore, you must reproject the HyP3 images before processing them through MintPy using QGIS if you only have a few images or gdalwarp if you have many. 
 - [GDALwarp Documentation](https://gdal.org/programs/gdalwarp.html)
 - [Reprojecting with GDALwarp Tutorial](https://www.youtube.com/watch?v=j9iB27RWOTg)
+- [Reproject, resample and clip raster data with GDAL in Python](https://www.youtube.com/watch?v=1jHhQKJOQ5M)
